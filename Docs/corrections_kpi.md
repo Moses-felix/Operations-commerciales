@@ -28,7 +28,7 @@ Les données d'origine, générées avec ChatGPT, étaient incohérentes : étap
 Elles sont remplacées par un générateur stable, `Code/generateur.py`, qui applique 15 contrôles bloquants avant toute écriture.
 
 ## Documentation bilingue (décembre 2026)
-`Docs/construire_documentation.py` produit un PDF français et un PDF anglais. `README.md`, `Docs/data_dictionary.md`, `Docs/kpi_fixes.md`, `Docs/publishing_guide.md` et `Portfolio/project_description_EN.md` sont les versions anglaises des documents.
+`Docs/construire_documentation.py` produit un PDF français et un PDF anglais. `README2.md`, `Docs/data_dictionary.md`, `Docs/kpi_fixes.md`, `Docs/publishing_guide.md` et `Portfolio/project_description_EN.md` sont les versions anglaises des documents.
 
 ## Limite connue
 Les KPI « YTD » filtrent sur la date de création. Les affaires récentes n'ont pas encore eu le temps de se clôturer, ce qui fait baisser le taux de réussite et la valeur gagnée face à N-1.

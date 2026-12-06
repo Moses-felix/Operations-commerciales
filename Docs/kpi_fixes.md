@@ -27,7 +27,7 @@ The original data, generated with ChatGPT, was inconsistent: contradictory stage
 It is replaced by a stable generator, `Code/generateur.py`, which applies 15 blocking checks before any write.
 
 ## Bilingual documentation (December 2026)
-`Docs/construire_documentation.py` produces a French PDF and an English PDF. `README.md`, `Docs/data_dictionary.md`, `Docs/kpi_fixes.md`, `Docs/publishing_guide.md` and `Portfolio/project_description_EN.md` are the English versions of the documents.
+`Docs/construire_documentation.py` produces a French PDF and an English PDF. `README2.md`, `Docs/data_dictionary.md`, `Docs/kpi_fixes.md`, `Docs/publishing_guide.md` and `Portfolio/project_description_EN.md` are the English versions of the documents.
 
 ## Known limitation
 The "YTD" KPIs filter on the creation date. Recent deals have not had time to close yet, which lowers the win rate and won value compared with last year.

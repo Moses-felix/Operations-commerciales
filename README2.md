@@ -1,6 +1,6 @@
 # GTM sales operations — French-language Tableau project
 
-*Version française : [LISEZMOI.md](LISEZMOI.md)*
+*Version française : [README.md](README.md)*
 
 This project is a Tableau sales dashboard organised into three pages: *Santé du pipeline* (pipeline health), *Commerciaux* (sales reps) and *Documentation*. Its data is simulated in Python. The data is consistent, stable from one day to the next and refreshed daily by a scheduled task, which then copies it to OneDrive.
 
@@ -23,7 +23,7 @@ The dashboard itself is in French. The English PDF (`Docs/Documentation_Operatio
 ```
 Operations_commerciales_dashboard/
 ├── Operations_commerciales_GTM_FR.twbx     ← workbook to open (data included)
-├── LISEZMOI.md · README.md                 ← French and English readme
+├── README.md · README2.md                  ← French and English readme
 ├── Code/
 │   ├── Mise_a_jour_donnees_Pipeline.ipynb  ← generation + checks + backup + write + summary
 │   ├── generateur.py                       ← simulation rules and 15 consistency checks

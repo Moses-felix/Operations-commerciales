@@ -1,6 +1,6 @@
 # Opérations commerciales GTM — Projet Tableau en français
 
-*English version: [README.md](README.md)*
+*English version: [README2.md](README2.md)*
 
 Ce projet est un tableau de bord commercial dans Tableau, organisé en trois pages : Santé du pipeline, Commerciaux et Documentation. Ses données sont simulées en Python. Elles sont cohérentes, stables d'un jour à l'autre et actualisées chaque jour par une tâche planifiée, qui copie ensuite les données dans OneDrive.
 
@@ -21,7 +21,7 @@ Ce projet est un tableau de bord commercial dans Tableau, organisé en trois pag
 ```
 Operations_commerciales_dashboard/
 ├── Operations_commerciales_GTM_FR.twbx     ← classeur à ouvrir (données incluses)
-├── LISEZMOI.md · README.md                 ← ce fichier (FR) et sa version anglaise
+├── README.md · README2.md                  ← ce fichier (FR) et sa version anglaise
 ├── Code/
 │   ├── Mise_a_jour_donnees_Pipeline.ipynb  ← génération + contrôles + sauvegarde + écriture + résumé
 │   ├── generateur.py                       ← règles de simulation et 15 contrôles de cohérence
