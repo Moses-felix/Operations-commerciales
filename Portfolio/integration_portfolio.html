@@ -1,12 +1,8 @@
 <!--
   Intégration du dashboard Tableau Public dans votre portfolio (Netlify).
-
-  1. Publiez le classeur sur Tableau Public (voir 06_documentation/guide_publication.md).
-  2. Sur la page du dashboard dans Tableau Public, cliquez sur « Partager » et copiez le lien.
-     Il ressemble à : https://public.tableau.com/views/OperationscommercialesGTMFR/Santdupipeline
-  3. Remplacez LIEN_TABLEAU_PUBLIC ci-dessous par ce lien (sans « ?:language=... » à la fin).
-  4. Collez la carte (bloc A) dans votre grille « Mes réalisations »,
-     et le bloc B dans une page dédiée au projet si vous voulez le dashboard intégré.
+  Liens Tableau Public et GitHub renseignés ; il reste à remplacer ID_VIDEO.
+  Collez la carte (bloc A) dans votre grille « Mes réalisations »,
+  et le bloc B dans une page dédiée au projet si vous voulez le dashboard intégré.
 -->
 
 <!-- A. Carte projet (lien vers Tableau Public) -->
@@ -19,8 +15,8 @@
        cohérentes actualisées chaque jour (tâche planifiée).</p>
     <p class="projet-outils">Tableau · Python (pandas) · Excel</p>
     <div class="projet-liens">
-      <a href="LIEN_TABLEAU_PUBLIC" target="_blank" rel="noopener">Voir le dashboard →</a>
-      <a href="LIEN_GITHUB" target="_blank" rel="noopener">Code et notebook →</a>
+      <a href="https://public.tableau.com/views/Operations_commerciales_GTM/Santdupipeline" target="_blank" rel="noopener">Voir le dashboard →</a>
+      <a href="https://github.com/Moses-felix/Operations-commerciales" target="_blank" rel="noopener">Code et notebook →</a>
     </div>
     <p class="projet-credit">Inspiré du design de Michael Fajemilehin (Viz of the Day)</p>
   </div>
@@ -29,7 +25,7 @@
 <!-- B. Dashboard intégré et interactif (API d'intégration Tableau v3) -->
 <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
 <tableau-viz
-  src="LIEN_TABLEAU_PUBLIC"
+  src="https://public.tableau.com/views/Operations_commerciales_GTM/Santdupipeline"
   toolbar="bottom"
   hide-tabs
   width="100%"

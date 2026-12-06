@@ -2,6 +2,8 @@
 
 *Version française : [README.md](README.md)*
 
+**Live dashboard: [Tableau Public](https://public.tableau.com/views/Operations_commerciales_GTM/Santdupipeline)**
+
 This project is a Tableau sales dashboard organised into three pages: *Santé du pipeline* (pipeline health), *Commerciaux* (sales reps) and *Documentation*. Its data is simulated in Python. The data is consistent, stable from one day to the next and refreshed daily by a scheduled task, which then copies it to OneDrive.
 
 The dashboard itself is in French. The English PDF (`Docs/Documentation_Operations_commerciales_EN.pdf`) explains it and translates the labels.

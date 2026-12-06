@@ -2,6 +2,8 @@
 
 *English version: [README2.md](README2.md)*
 
+**Dashboard en ligne : [Tableau Public](https://public.tableau.com/views/Operations_commerciales_GTM/Santdupipeline)**
+
 Ce projet est un tableau de bord commercial dans Tableau, organisé en trois pages : Santé du pipeline, Commerciaux et Documentation. Ses données sont simulées en Python. Elles sont cohérentes, stables d'un jour à l'autre et actualisées chaque jour par une tâche planifiée, qui copie ensuite les données dans OneDrive.
 
 > Design original : **Michael Fajemilehin** (*Sales Operation Dashboard*, Viz of the Day, Tableau Public).
