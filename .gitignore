@@ -1,0 +1,10 @@
+# Clé Google : ne jamais publier
+cle_compte_service.json
+# Journal et sauvegardes locales
+Code/log_pipeline.txt
+Data Source/Sauvegardes/
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.twbx.nouveau
+hyperd*.log
