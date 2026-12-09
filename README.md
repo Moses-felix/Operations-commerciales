@@ -37,7 +37,7 @@ Operations_commerciales_dashboard/
 │   ├── csv/                                ← mêmes tables en CSV
 │   └── Sauvegardes/                        ← anciennes versions (7 gardées, exclues de OneDrive)
 ├── Docs/
-│   ├── Documentation_Operations_commerciales_FR.pdf · …_EN.pdf
+│   ├── Operations_commerciales_FR.pdf · …_EN.pdf
 │   ├── construire_documentation.py         ← regénère les deux PDF avec vos captures
 │   ├── dictionnaire_donnees.md · corrections_kpi.md · guide_publication.md   (FR)
 │   └── data_dictionary.md · kpi_fixes.md · publishing_guide.md               (EN)

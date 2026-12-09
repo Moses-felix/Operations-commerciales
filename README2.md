@@ -6,7 +6,7 @@
 
 This project is a Tableau sales dashboard organised into three pages: *Santé du pipeline* (pipeline health), *Commerciaux* (sales reps) and *Documentation*. Its data is simulated in Python. The data is consistent, stable from one day to the next and refreshed daily by a scheduled task, which then copies it to OneDrive.
 
-The dashboard itself is in French. The English PDF (`Docs/Documentation_Operations_commerciales_EN.pdf`) explains it and translates the labels.
+The dashboard itself is in French. The English PDF (`Docs/Operations_commerciales_EN.pdf`) explains it and translates the labels.
 
 > Original design: **Michael Fajemilehin** (*Sales Operation Dashboard*, Viz of the Day, Tableau Public).
 > Adaptation, French translation, KPI fixes, data and automation: **Moise Hounmenou**.
@@ -39,7 +39,7 @@ Operations_commerciales_dashboard/
 │   ├── csv/                                ← same tables as CSV
 │   └── Sauvegardes/                        ← previous versions (7 kept, excluded from OneDrive)
 ├── Docs/
-│   ├── Documentation_Operations_commerciales_FR.pdf · …_EN.pdf
+│   ├── Operations_commerciales_FR.pdf · …_EN.pdf
 │   ├── construire_documentation.py         ← rebuilds both PDFs with your screenshots
 │   ├── dictionnaire_donnees.md · corrections_kpi.md · guide_publication.md   (FR)
 │   └── data_dictionary.md · kpi_fixes.md · publishing_guide.md               (EN)
